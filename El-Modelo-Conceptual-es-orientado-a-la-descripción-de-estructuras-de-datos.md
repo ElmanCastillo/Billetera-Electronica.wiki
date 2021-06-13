@@ -1,0 +1,1 @@
+[El Modelo Conceptual es orientado a la descripción de estructuras de datos](https://github.com/ElmanCastillo/Billetera-Electronica/issues/16)
