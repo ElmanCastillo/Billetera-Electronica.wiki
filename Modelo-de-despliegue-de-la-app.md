@@ -1,0 +1,1 @@
+[Modelo de despliegue de la app](https://github.com/ElmanCastillo/Billetera-Electronica/issues/18)
